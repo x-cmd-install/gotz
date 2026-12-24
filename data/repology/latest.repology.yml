@@ -36,3 +36,27 @@
   origversion: null
   status: rolling
   summary: Displays timezones in your terminal
+- repo: vaur
+  srcname: gotz
+  binname: gotz
+  visiblename: gotz
+  version: 0.1.15
+  origversion: 0.1.15-1
+  status: newest
+  summary: CLI timezone info
+  maintainers:
+    - 1995parham@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: gotz-bin
+  binname: gotz-bin
+  visiblename: gotz-bin
+  version: 0.1.15
+  origversion: 0.1.15-1
+  status: newest
+  summary: A simple CLI timezone info tool
+  maintainers:
+    - vitaliikuzhdin@aur
+  licenses:
+    - MIT
